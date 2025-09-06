@@ -395,6 +395,23 @@ export default function Home() {
               Scan QR code to view menu anytime, anywhere
             </p>
           </div>
+          
+          <div className="border-t border-gray-800 pt-6 mt-6">
+            <p className="text-gray-400 text-sm">
+              Digital Menu crafted with precision by{' '}
+              <a 
+                href="https://www.lazlle.studio/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-blue-400 hover:text-blue-300 underline transition-colors"
+              >
+                Lazlle & Co.
+              </a>
+            </p>
+            <p className="text-gray-500 text-xs mt-1">
+              Professional QR Code Menu Solutions for Restaurants
+            </p>
+          </div>
         </div>
       </footer>
     </div>
